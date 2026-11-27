@@ -1,6 +1,8 @@
-import Stats from './Stats.jsx'
+export default function About({ repos }) {
+  const languages = Array.from(new Set(repos.map((repo) => repo.language).filter(Boolean))).sort((a, b) =>
+    a.localeCompare(b),
+  )
 
-export default function About({ profile, repos }) {
   return (
     <section className="section about page reveal" id="about-more">
       <div className="about-copy">
@@ -16,9 +18,17 @@ export default function About({ profile, repos }) {
           green, and open-source pull requests that someone else can read without a translator.
         </p>
       </div>
-      <div className="about-stats">
-        <Stats profile={profile} repos={repos} />
-        <p className="stats-note">Numbers pulled live from the public GitHub API.</p>
+
+      <div className="about-languages">
+        <span className="about-languages-label">Languages in repositories</span>
+        <div className="language-cloud" aria-label="Repository languages">
+          {languages.length > 0 ? (
+            languages.map((language) => <span key={language}>{language}</span>)
+          ) : (
+            <span>More on GitHub</span>
+          )}
+        </div>
+        <p className="language-note">Derived from live public GitHub data - no vanity counters.</p>
       </div>
     </section>
   )

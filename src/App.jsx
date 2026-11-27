@@ -66,7 +66,7 @@ export default function App() {
       <main id="top">
         <Hero profile={profile} />
         <Ticker />
-        <About profile={profile} repos={repos} />
+        <About repos={repos} />
         <Featured />
         <Capabilities />
         <Journey />

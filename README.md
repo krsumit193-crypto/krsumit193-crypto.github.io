@@ -9,7 +9,7 @@ A React + Vite portfolio that reads profile and repository data from the **publi
 ## What is inside
 
 - **Cinematic hero**: animated aurora, grid, cursor glow, rotating role line, floating terminal card
-- **About + live stats**: real GitHub name, bio, avatar, followers, repos, stars and languages
+- **About + languages**: real GitHub bio and avatar, plus language chips derived from live repositories — no repo/follower/star counters
 - **Featured case studies**: BugTrace, Dev Roadmaps and the Terminal ASCII Card with problem → approach → outcome, metrics and stack chips
 - **Also shipped** strip for WayHome and VEYRA
 - **Capabilities** cards and a **journey timeline** built from the actual repository history
