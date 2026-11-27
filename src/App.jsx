@@ -7,6 +7,7 @@ import Featured from './components/Featured.jsx'
 import Hero from './components/Hero.jsx'
 import Journey from './components/Journey.jsx'
 import Projects from './components/Projects.jsx'
+import ScrollProgress from './components/ScrollProgress.jsx'
 import Ticker from './components/Ticker.jsx'
 import snapshot from './data/profile.json'
 import useReveal from './hooks/useReveal.js'
@@ -45,6 +46,7 @@ export default function App() {
 
   return (
     <div className="site">
+      <ScrollProgress />
       <header className="topbar">
         <a className="brand" href="#top">
           <span aria-hidden="true">◈</span>

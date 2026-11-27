@@ -8,14 +8,15 @@ A React + Vite portfolio that reads profile and repository data from the **publi
 
 ## What is inside
 
-- **Cinematic hero**: animated aurora, grid, cursor glow, rotating role line, floating terminal card
+- **Cinematic hero**: animated aurora, grid, cursor glow, light sweep, staggered entry, shimmer title, rotating role line and floating terminal card
+- **Scroll progress**: slim animated progress bar at the top of the viewport
 - **About + languages**: real GitHub bio and avatar, plus language chips derived from live repositories — no repo/follower/star counters
 - **Featured case studies**: BugTrace, Dev Roadmaps and the Terminal ASCII Card with problem → approach → outcome, metrics and stack chips
 - **Also shipped** strip for WayHome and VEYRA
 - **Capabilities** cards and a **journey timeline** built from the actual repository history
 - **Repository archive**: live GitHub data with search, language chips, fork toggle and sorting
 - **Contact CTA** with one-click copy of the GitHub handle
-- Plain CSS, scroll reveals and `prefers-reduced-motion` support; no UI framework
+- Plain CSS with staggered reveals, feature scan-lines, pulsing contact halo and full `prefers-reduced-motion` support; no UI framework
 
 Curated stories live in `src/data/story.js`. GitHub profile and repo data still come from the public API at runtime, with `src/data/profile.json` as the cached fallback.
 

@@ -30,6 +30,7 @@ export default function Hero({ profile }) {
       </div>
       <div className="hero-grid" aria-hidden="true" />
       <div className="cursor-glow" aria-hidden="true" />
+      <span className="hero-sweep" aria-hidden="true" />
 
       <div className="hero-inner page">
         <div className="hero-copy">
