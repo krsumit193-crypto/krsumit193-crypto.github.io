@@ -30,12 +30,12 @@ export default function Projects({ repos }) {
   }, [repos, query, language, includeForks, sort])
 
   return (
-    <section className="projects" id="projects">
+    <section className="section projects page reveal" id="projects">
       <div className="section-head">
         <div>
-          <p className="eyebrow">Selected work</p>
-          <h2>Projects</h2>
-          <p className="section-sub">Repositories pulled from GitHub, sorted and filtered right here.</p>
+          <p className="eyebrow">The archive</p>
+          <h2>Every repository, one place.</h2>
+          <p className="section-sub">Live GitHub data - search, filter and sort the full record.</p>
         </div>
         <span className="section-count">
           {visible.length} {visible.length === 1 ? 'repo' : 'repos'}

@@ -8,11 +8,16 @@ A React + Vite portfolio that reads profile and repository data from the **publi
 
 ## What is inside
 
-- Hero with real GitHub name, bio, avatar, location and member-since year
-- Stat cards: public repos, followers, stars across repos, languages used
-- Skills derived from repository languages and descriptions
-- Searchable / filterable project grid with language chips, fork toggle and sorting
-- Responsive dark UI, plain CSS, no UI framework
+- **Cinematic hero**: animated aurora, grid, cursor glow, rotating role line, floating terminal card
+- **About + live stats**: real GitHub name, bio, avatar, followers, repos, stars and languages
+- **Featured case studies**: BugTrace, Dev Roadmaps and the Terminal ASCII Card with problem → approach → outcome, metrics and stack chips
+- **Also shipped** strip for WayHome and VEYRA
+- **Capabilities** cards and a **journey timeline** built from the actual repository history
+- **Repository archive**: live GitHub data with search, language chips, fork toggle and sorting
+- **Contact CTA** with one-click copy of the GitHub handle
+- Plain CSS, scroll reveals and `prefers-reduced-motion` support; no UI framework
+
+Curated stories live in `src/data/story.js`. GitHub profile and repo data still come from the public API at runtime, with `src/data/profile.json` as the cached fallback.
 
 ## Local development
 
