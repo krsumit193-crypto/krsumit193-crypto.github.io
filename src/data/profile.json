@@ -1,0 +1,150 @@
+{
+    "fetchedAt":  "2026-11-27T15:12:16Z",
+    "profile":  {
+                    "avatar_url":  "https://avatars.githubusercontent.com/u/250093388?v=4",
+                    "bio":  "B.Tech CSE Student | Aspiring Software Developer | DSA \u0026 Problem Solving | Backend Development",
+                    "blog":  "",
+                    "created_at":  "2025-12-17T07:13:31Z",
+                    "followers":  0,
+                    "html_url":  "https://github.com/krsumit193-crypto",
+                    "location":  "Jaipur,Rajasthan ,India",
+                    "login":  "krsumit193-crypto",
+                    "name":  "Sumit Kumar",
+                    "public_repos":  11,
+                    "twitter_username":  null
+                },
+    "repos":  [
+                  {
+                      "default_branch":  "main",
+                      "description":  "Portfolio of Sumit Kumar - React Vite GitHub data",
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/krsumit193-crypto.github.io",
+                      "language":  null,
+                      "name":  "krsumit193-crypto.github.io",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-27T15:11:26Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  "Full-stack developer roadmaps: a separate, progress-tracked learning path for every language. FastAPI + React.",
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/dev-roadmaps",
+                      "language":  "Python",
+                      "name":  "dev-roadmaps",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-27T15:00:40Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  null,
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/WayHome",
+                      "language":  "Java",
+                      "name":  "WayHome",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-27T05:01:44Z"
+                  },
+                  {
+                      "default_branch":  "master",
+                      "description":  "Apache Maven Artifact Resolver",
+                      "fork":  true,
+                      "forks_count":  0,
+                      "homepage":  "https://maven.apache.org/resolver/",
+                      "html_url":  "https://github.com/krsumit193-crypto/maven-resolver",
+                      "language":  null,
+                      "name":  "maven-resolver",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-26T14:44:35Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  "A tool to generate terminal-style ASCII SVGs from your GitHub profile contribution data",
+                      "fork":  true,
+                      "forks_count":  0,
+                      "homepage":  "https://github-readme-insight-terminal-asci.vercel.app",
+                      "html_url":  "https://github.com/krsumit193-crypto/github-readme-insight-terminal-ascii",
+                      "language":  null,
+                      "name":  "github-readme-insight-terminal-ascii",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-26T04:33:17Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  null,
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/VEYRA",
+                      "language":  "Java",
+                      "name":  "VEYRA",
+                      "stargazers_count":  1,
+                      "updated_at":  "2026-11-25T12:44:30Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  "BASIC java programming",
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/Java-Basics-",
+                      "language":  "Java",
+                      "name":  "Java-Basics-",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-24T05:23:44Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  "code repo for javascript",
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/js-sharma",
+                      "language":  "JavaScript",
+                      "name":  "js-sharma",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-24T04:55:15Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  "BugTrace - Smart Error Log Analyzer (Java 21, Spring Boot 3.5.16, MySQL, React 19 + Vite 8)",
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/bugtrace",
+                      "language":  "Java",
+                      "name":  "bugtrace",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-23T10:18:11Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  "C++ solutions and practice problems covering Data Structures and Algorithms, including arrays, binary search, sorting, recursion, linked lists, and trees.",
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  "",
+                      "html_url":  "https://github.com/krsumit193-crypto/DSA-Cpp",
+                      "language":  "C++",
+                      "name":  "DSA-Cpp",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-11-12T11:17:06Z"
+                  },
+                  {
+                      "default_branch":  "main",
+                      "description":  null,
+                      "fork":  false,
+                      "forks_count":  0,
+                      "homepage":  null,
+                      "html_url":  "https://github.com/krsumit193-crypto/krsumit193-crypto",
+                      "language":  null,
+                      "name":  "krsumit193-crypto",
+                      "stargazers_count":  0,
+                      "updated_at":  "2026-10-20T02:49:57Z"
+                  }
+              ]
+}
